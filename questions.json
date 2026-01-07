@@ -1,0 +1,250 @@
+{
+  "heading": "G6_Multiplication Using Area Models",
+  "topics": [
+    {
+      "heading": "Multiplication Using Area Models",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["The given model represents"],
+    "options": [
+      { "text": "248 × 4" },
+      { "text": "247 × 4" },
+      { "text": "244 × 4" },
+      { "text": "248 × 4" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["The given model represents which of the following multiplication:"],
+    "options": [
+      { "text": "88 × 27" },
+      { "text": "80 × 27" },
+      { "text": "87 × 28" },
+      { "text": "78 × 28" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["The given model represents"],
+    "options": [
+      { "text": "218 × 250" },
+      { "text": "340 × 242" },
+      { "text": "214 × 243" },
+      { "text": "213 × 342" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which model represents 85 × 23?"],
+    "options": [
+      { "image": "./assests/images/option/1.png" },
+      { "image": "./assests/images/option/2.png" },
+      { "image": "./assests/images/option/3.png" },
+      { "image": "./assests/images/option/4.png" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which model represents 443 × 922?"],
+    "options": [
+      { "image": "./assests/images/option/5.png" },
+      { "image": "./assests/images/option/6.png" },
+      { "image": "./assests/images/option/7.png" },
+      { "image": "./assests/images/option/8.png" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["Observe the given model and find the product of 24 × 34."],
+    "options": [
+      { "text": "868" },
+      { "text": "826" },
+      { "text": "816" },
+      { "text": "861" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["Find the area of rectangles A and B in the given model."],
+    "options": [
+      { "text": "5,600 and 1" },
+      { "text": "4,600 and 2" },
+      { "text": "5,070 and 2" },
+      { "text": "5,345 and 1" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 8,
+    "question": ["Observe the given model and find the values of A, B and C."],
+    "options": [
+      { "text": "A=10,000, B=2,000, C=25" },
+      { "text": "A=1,800, B=2,000, C=20" },
+      { "text": "A=18,000, B=200, C=25" },
+      { "text": "A=12,000, B=1,000, C=20" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["Calculate the product of 64 and 15 using the given model."],
+    "options": [
+      { "text": "860" },
+      { "text": "960" },
+      { "text": "940" },
+      { "text": "1024" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["Determine the value of A, B and C."],
+    "options": [
+      { "text": "A=90, B=2, C=12" },
+      { "text": "A=60, B=2, C=4" },
+      { "text": "A=6, B=4, C=2" },
+      { "text": "A=30, B=1, C=4" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 11,
+    "question": ["The following area model represents which multiplication?"],
+    "options": [
+      { "text": "346 × 524" },
+      { "text": "504 × 326" },
+      { "text": "336 × 524" },
+      { "text": "546 × 304" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 12,
+    "question": ["The following area model represents which multiplication?"],
+    "options": [
+      { "text": "258 × 247" },
+      { "text": "278 × 354" },
+      { "text": "258 × 347" },
+      { "text": "358 × 274" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 13,
+    "question": ["The following area model represents which multiplication?"],
+    "options": [
+      { "text": "472 × 439" },
+      { "text": "429 × 679" },
+      { "text": "672 × 439" },
+      { "text": "472 × 639" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 14,
+    "question": ["The following area model represents which multiplication?"],
+    "options": [
+      { "text": "186 × 735" },
+      { "text": "186 × 135" },
+      { "text": "176 × 830" },
+      { "text": "186 × 705" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/15.png"
+  },
+  {
+    "questionNo": 15,
+    "question": ["The following area model represents which multiplication?"],
+    "options": [
+      { "text": "834 × 516" },
+      { "text": "534 × 816" },
+      { "text": "504 × 836" },
+      { "text": "534 × 861" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/16.png"
+  },
+  {
+    "questionNo": 16,
+    "question": ["What number should replace the '?'"],
+    "options": [
+      { "text": "1500" },
+      { "text": "2000" },
+      { "text": "1200" },
+      { "text": "1000" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/17.png"
+  },
+  {
+    "questionNo": 17,
+    "question": ["What number should replace the '?'"],
+    "options": [
+      { "text": "20000" },
+      { "text": "18000" },
+      { "text": "12000" },
+      { "text": "15000" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/18.png"
+  },
+  {
+    "questionNo": 18,
+    "question": ["What number should replace the '?'"],
+    "options": [
+      { "text": "150" },
+      { "text": "1500" },
+      { "text": "2000" },
+      { "text": "2500" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 19,
+    "question": ["What number should replace the '?'"],
+    "options": [
+      { "text": "1200" },
+      { "text": "1400" },
+      { "text": "1500" },
+      { "text": "150" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/20.png"
+  },
+  {
+    "questionNo": 20,
+    "question": ["What number should replace the '?'"],
+    "options": [
+      { "text": "80" },
+      { "text": "160" },
+      { "text": "120" },
+      { "text": "200" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/21.png"
+  }
+]
+
+
+    }
+  ]
+}
